@@ -1,0 +1,1789 @@
+
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#19130f">
+<meta name="description" content="Da Fratelli Козлодуй – пици, закуски, мекици, козунаци и вкусни специалитети.">
+<title>DA FRATELLI | Signature Bakery & Pizza</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --black:#19130f;
+  --dark:#241a14;
+  --dark2:#302219;
+  --gold:#c7a367;
+  --gold2:#e8d4a9;
+  --cream:#f7f1e7;
+  --white:#fffdf9;
+  --red:#984531;
+  --muted:#82766a;
+  --line:#e8dfd2;
+  --shadow:0 15px 45px rgba(34,24,15,.10);
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:90px;
+}
+
+body {
+  font-family:'DM Sans',sans-serif;
+  background:var(--cream);
+  color:var(--black);
+  line-height:1.6;
+}
+
+body.no-scroll {overflow:hidden}
+
+button,input {font:inherit}
+button {cursor:pointer}
+a {text-decoration:none;color:inherit}
+img {max-width:100%;display:block}
+
+.serif {font-family:'Playfair Display',serif}
+
+.container {
+  width:min(1200px,92%);
+  margin:auto;
+}
+
+.gold-text {color:var(--gold2)}
+
+.eyebrow {
+  color:var(--gold);
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:4px;
+  text-transform:uppercase;
+}
+
+.section-title {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(34px,5vw,52px);
+  font-weight:500;
+  line-height:1.2;
+}
+
+.section-description {
+  color:var(--muted);
+  max-width:650px;
+  margin:13px auto 0;
+  font-size:14px;
+}
+
+.gold-line {
+  height:1px;
+  width:65px;
+  background:var(--gold);
+  margin:20px auto;
+}
+
+.btn {
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  gap:9px;
+  padding:14px 23px;
+  border:1px solid var(--gold);
+  background:var(--gold);
+  color:var(--black);
+  font-weight:800;
+  font-size:11px;
+  letter-spacing:1.3px;
+  transition:.3s;
+  border-radius:3px;
+}
+
+.btn:hover {
+  background:var(--gold2);
+  border-color:var(--gold2);
+  transform:translateY(-3px);
+}
+
+.btn-outline {
+  background:transparent;
+  color:var(--gold2);
+  border-color:var(--gold);
+}
+
+.btn-outline:hover {
+  background:var(--gold);
+  color:var(--black);
+}
+
+/* ANNOUNCEMENT */
+
+.announcement {
+  background:#100c09;
+  color:var(--gold2);
+  text-align:center;
+  padding:8px;
+  font-size:9px;
+  font-weight:800;
+  letter-spacing:3px;
+}
+
+/* NAVIGATION */
+
+.navbar {
+  position:sticky;
+  top:0;
+  z-index:50;
+  background:rgba(25,19,15,.97);
+  backdrop-filter:blur(15px);
+  border-bottom:1px solid rgba(199,163,103,.35);
+}
+
+.nav-inner {
+  width:min(1250px,94%);
+  margin:auto;
+  min-height:82px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.brand {
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.brand-mark {
+  width:48px;
+  height:48px;
+  border:1px solid var(--gold);
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  color:var(--gold2);
+  font-family:'Playfair Display',serif;
+  font-size:19px;
+  font-weight:700;
+  flex-shrink:0;
+}
+
+.brand-name {
+  font-family:'Playfair Display',serif;
+  color:var(--gold2);
+  font-size:23px;
+  font-weight:700;
+  letter-spacing:2px;
+  line-height:1.1;
+}
+
+.brand-sub {
+  font-size:8px;
+  color:#b9a98e;
+  letter-spacing:3px;
+}
+
+.nav-links {
+  display:flex;
+  align-items:center;
+  gap:25px;
+}
+
+.nav-links a {
+  color:#e7dfd4;
+  font-size:11px;
+  font-weight:700;
+  transition:.2s;
+}
+
+.nav-links a:hover {color:var(--gold2)}
+
+.nav-actions {
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.cart-button {
+  position:relative;
+  border:1px solid var(--gold);
+  color:var(--gold2);
+  background:transparent;
+  padding:10px 15px;
+  font-size:12px;
+  font-weight:700;
+}
+
+.cart-count {
+  position:absolute;
+  top:-9px;
+  right:-9px;
+  width:20px;
+  height:20px;
+  border-radius:50%;
+  background:var(--gold);
+  color:var(--black);
+  display:grid;
+  place-items:center;
+  font-size:10px;
+  font-weight:800;
+}
+
+.mobile-toggle {
+  display:none;
+  color:var(--gold2);
+  background:none;
+  border:0;
+  font-size:25px;
+}
+
+/* HERO */
+
+.hero {
+  min-height:650px;
+  background:
+    linear-gradient(90deg,rgba(17,12,8,.95),rgba(17,12,8,.73),rgba(17,12,8,.15)),
+    url('https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=2000&q=90') center/cover;
+  display:flex;
+  align-items:center;
+  color:white;
+}
+
+.hero-content {
+  width:min(1200px,92%);
+  margin:auto;
+  padding:100px 0;
+}
+
+.hero h1 {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(48px,7vw,88px);
+  font-weight:500;
+  line-height:1.06;
+  max-width:850px;
+  margin:20px 0;
+}
+
+.hero h1 em {
+  color:var(--gold2);
+  font-weight:400;
+}
+
+.hero-description {
+  color:#e1d5c7;
+  max-width:530px;
+  font-size:15px;
+  margin-bottom:30px;
+}
+
+.hero-buttons {
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+}
+
+.hero-note {
+  margin-top:55px;
+  color:#d2c2ad;
+  font-size:10px;
+  letter-spacing:3px;
+}
+
+/* FEATURE STRIP */
+
+.feature-strip {
+  background:var(--dark);
+  color:var(--gold2);
+  padding:22px 10px;
+  border-top:1px solid var(--gold);
+  border-bottom:1px solid var(--gold);
+}
+
+.feature-inner {
+  width:min(1100px,94%);
+  margin:auto;
+  display:flex;
+  justify-content:space-around;
+  flex-wrap:wrap;
+  gap:20px;
+}
+
+.feature {
+  text-align:center;
+  font-size:10px;
+  font-weight:700;
+  letter-spacing:2px;
+}
+
+.feature span {
+  display:block;
+  font-size:19px;
+  margin-bottom:4px;
+}
+
+/* STORY */
+
+.story {
+  padding:110px 0;
+  text-align:center;
+}
+
+.story-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:65px;
+  align-items:center;
+  text-align:left;
+}
+
+.story-image {
+  position:relative;
+  min-height:480px;
+}
+
+.story-image img {
+  width:100%;
+  height:480px;
+  object-fit:cover;
+}
+
+.story-image:after {
+  content:"";
+  position:absolute;
+  inset:15px -15px -15px 15px;
+  border:1px solid var(--gold);
+  pointer-events:none;
+}
+
+.story-copy h2 {
+  margin:16px 0;
+}
+
+.story-copy p {
+  color:#74685c;
+  font-size:14px;
+  margin:15px 0;
+}
+
+.story-signature {
+  color:var(--red);
+  font-family:'Playfair Display',serif;
+  font-size:24px;
+  font-style:italic;
+  margin-top:25px;
+}
+
+/* QUOTE */
+
+.quote {
+  background:var(--dark);
+  padding:75px 20px;
+  text-align:center;
+  color:white;
+}
+
+.quote p {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(25px,4vw,40px);
+  max-width:900px;
+  margin:auto;
+  line-height:1.4;
+}
+
+.quote small {
+  display:block;
+  color:var(--gold2);
+  font-size:10px;
+  letter-spacing:4px;
+  margin-top:23px;
+}
+
+/* MENU */
+
+.menu-section {
+  padding:95px 0;
+}
+
+.menu-heading {
+  text-align:center;
+  margin-bottom:35px;
+}
+
+.search-wrap {
+  max-width:420px;
+  margin:25px auto 20px;
+}
+
+.search-input {
+  width:100%;
+  padding:14px 18px;
+  background:var(--white);
+  border:1px solid var(--line);
+  outline:none;
+  border-radius:3px;
+  color:var(--black);
+}
+
+.search-input:focus {border-color:var(--gold)}
+
+.filters {
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:8px;
+  margin:20px auto 35px;
+}
+
+.filter-btn {
+  background:var(--white);
+  border:1px solid #ded2c1;
+  padding:10px 16px;
+  font-size:10px;
+  font-weight:800;
+  color:var(--dark);
+  transition:.25s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background:var(--dark);
+  border-color:var(--dark);
+  color:var(--gold2);
+}
+
+.menu-grid {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:23px;
+}
+
+.product-card {
+  background:var(--white);
+  border:1px solid var(--line);
+  box-shadow:0 8px 30px rgba(40,25,15,.05);
+  transition:.3s;
+  overflow:hidden;
+}
+
+.product-card:hover {
+  transform:translateY(-6px);
+  box-shadow:var(--shadow);
+}
+
+.product-photo {
+  height:220px;
+  overflow:hidden;
+  position:relative;
+  background:#e9dfd0;
+}
+
+.product-photo img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:.6s;
+}
+
+.product-card:hover .product-photo img {
+  transform:scale(1.07);
+}
+
+.product-body {padding:22px}
+
+.product-tag {
+  color:var(--red);
+  font-size:9px;
+  font-weight:800;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+
+.product-body h3 {
+  font-family:'Playfair Display',serif;
+  font-size:26px;
+  font-weight:600;
+  margin:6px 0;
+}
+
+.product-description {
+  font-size:11px;
+  color:var(--muted);
+  min-height:38px;
+  padding-bottom:12px;
+  border-bottom:1px solid var(--line);
+}
+
+.product-list {list-style:none}
+
+.product-item {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:8px;
+  padding:11px 0;
+  border-bottom:1px dashed #e6ddcf;
+  font-size:12px;
+}
+
+.product-item:last-child {border-bottom:0}
+
+.product-price {
+  color:var(--red);
+  font-weight:800;
+  white-space:nowrap;
+}
+
+.add-button {
+  background:var(--dark);
+  color:var(--gold2);
+  border:0;
+  padding:7px 10px;
+  font-size:10px;
+  font-weight:800;
+  transition:.2s;
+}
+
+.add-button:hover {
+  background:var(--gold);
+  color:var(--black);
+}
+
+.empty-message {
+  grid-column:1/-1;
+  text-align:center;
+  padding:50px 10px;
+  color:var(--muted);
+}
+
+.hidden {display:none!important}
+
+/* GALLERY */
+
+.gallery-section {
+  padding:95px 0;
+  background:#eee5d8;
+}
+
+.gallery-heading {
+  text-align:center;
+  margin-bottom:35px;
+}
+
+.gallery-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  grid-auto-rows:230px;
+  gap:12px;
+}
+
+.gallery-item {
+  overflow:hidden;
+  position:relative;
+  background:#d8c8b3;
+}
+
+.gallery-item:first-child {
+  grid-column:span 2;
+  grid-row:span 2;
+}
+
+.gallery-item img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:.6s;
+}
+
+.gallery-item:hover img {transform:scale(1.08)}
+
+.gallery-caption {
+  position:absolute;
+  bottom:0;
+  left:0;
+  right:0;
+  padding:35px 15px 14px;
+  background:linear-gradient(transparent,rgba(0,0,0,.7));
+  color:white;
+  font-family:'Playfair Display',serif;
+  font-size:18px;
+}
+
+/* VALUES */
+
+.values-section {
+  padding:95px 0;
+  text-align:center;
+}
+
+.values-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:17px;
+  margin-top:40px;
+}
+
+.value-card {
+  background:var(--white);
+  border-bottom:2px solid var(--gold);
+  padding:30px 18px;
+}
+
+.value-icon {
+  font-size:26px;
+  color:var(--gold);
+  margin-bottom:13px;
+}
+
+.value-card h3 {
+  font-family:'Playfair Display',serif;
+  font-size:22px;
+  margin-bottom:9px;
+}
+
+.value-card p {
+  color:var(--muted);
+  font-size:12px;
+}
+
+/* CTA */
+
+.cta {
+  background:
+    linear-gradient(rgba(25,17,11,.88),rgba(25,17,11,.88)),
+    url('https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1500&q=85') center/cover;
+  text-align:center;
+  color:white;
+  padding:90px 20px;
+}
+
+.cta h2 {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(35px,5vw,52px);
+  color:var(--gold2);
+  margin:12px 0;
+}
+
+.cta p {
+  max-width:600px;
+  margin:0 auto 25px;
+  color:#d8cbbd;
+  font-size:14px;
+}
+
+/* FOOTER */
+
+.footer {
+  background:#130e0a;
+  color:white;
+  padding:65px 0 25px;
+  border-top:2px solid var(--gold);
+}
+
+.footer-grid {
+  display:grid;
+  grid-template-columns:1.4fr 1fr 1fr;
+  gap:45px;
+}
+
+.footer-logo {
+  font-family:'Playfair Display',serif;
+  font-size:36px;
+  color:var(--gold2);
+  letter-spacing:2px;
+}
+
+.footer p {
+  color:#bcb0a2;
+  font-size:12px;
+  margin:10px 0;
+}
+
+.footer h3 {
+  color:var(--gold2);
+  font-family:'Playfair Display',serif;
+  font-size:21px;
+  margin-bottom:13px;
+}
+
+.footer-links {
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.footer-links a {
+  color:#c8bcae;
+  font-size:12px;
+}
+
+.footer-links a:hover {color:var(--gold2)}
+
+.footer-bottom {
+  border-top:1px solid #40352a;
+  margin-top:40px;
+  padding-top:20px;
+  text-align:center;
+  color:#83766a;
+  font-size:10px;
+}
+
+/* CART DRAWER */
+
+.overlay {
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.6);
+  z-index:100;
+  opacity:0;
+  visibility:hidden;
+  transition:.3s;
+}
+
+.overlay.open {
+  opacity:1;
+  visibility:visible;
+}
+
+.cart-drawer {
+  position:fixed;
+  top:0;
+  right:0;
+  width:min(440px,100%);
+  height:100%;
+  background:var(--white);
+  z-index:101;
+  transform:translateX(105%);
+  transition:.35s;
+  display:flex;
+  flex-direction:column;
+  box-shadow:-10px 0 40px #0002;
+}
+
+.cart-drawer.open {transform:translateX(0)}
+
+.cart-header {
+  background:var(--dark);
+  color:var(--gold2);
+  padding:22px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.cart-header h2 {
+  font-family:'Playfair Display',serif;
+  font-size:26px;
+}
+
+.close-cart {
+  background:none;
+  border:0;
+  color:white;
+  font-size:26px;
+}
+
+.cart-items {
+  flex:1;
+  overflow-y:auto;
+  padding:20px;
+}
+
+.cart-empty {
+  text-align:center;
+  color:var(--muted);
+  padding:60px 10px;
+}
+
+.cart-row {
+  display:grid;
+  grid-template-columns:1fr auto;
+  gap:10px;
+  padding:14px 0;
+  border-bottom:1px solid var(--line);
+}
+
+.cart-row h4 {font-size:13px}
+
+.cart-row small {
+  color:var(--red);
+  font-weight:800;
+}
+
+.quantity-controls {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin-top:8px;
+}
+
+.quantity-controls button {
+  width:25px;
+  height:25px;
+  border:1px solid var(--line);
+  background:var(--cream);
+}
+
+.remove-item {
+  background:none;
+  border:0;
+  color:var(--red);
+  font-size:11px;
+  margin-top:7px;
+}
+
+.cart-footer {
+  padding:22px;
+  border-top:1px solid var(--line);
+  background:var(--cream);
+}
+
+.cart-total {
+  display:flex;
+  justify-content:space-between;
+  font-weight:800;
+  font-size:19px;
+  margin-bottom:15px;
+}
+
+.cart-footer .btn {
+  width:100%;
+  border:0;
+}
+
+.cart-note {
+  color:var(--muted);
+  font-size:10px;
+  margin-top:12px;
+  text-align:center;
+}
+
+/* ORDER DETAILS */
+
+.order-modal {
+  position:fixed;
+  inset:0;
+  z-index:110;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:15px;
+  background:rgba(0,0,0,.7);
+}
+
+.order-modal.open {display:flex}
+
+.order-box {
+  width:min(460px,100%);
+  max-height:90vh;
+  overflow-y:auto;
+  background:var(--white);
+  padding:28px;
+}
+
+.order-box h2 {
+  font-family:'Playfair Display',serif;
+  font-size:29px;
+  margin-bottom:5px;
+}
+
+.order-box p {
+  font-size:12px;
+  color:var(--muted);
+  margin-bottom:18px;
+}
+
+.form-group {margin-bottom:13px}
+
+.form-group label {
+  display:block;
+  font-size:11px;
+  font-weight:800;
+  margin-bottom:5px;
+}
+
+.form-group input,
+.form-group textarea {
+  width:100%;
+  padding:12px;
+  border:1px solid var(--line);
+  background:white;
+  outline:none;
+  font-size:13px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {border-color:var(--gold)}
+
+.form-group textarea {
+  min-height:75px;
+  resize:vertical;
+}
+
+.order-box .btn {
+  width:100%;
+  border:0;
+}
+
+.order-cancel {
+  display:block;
+  text-align:center;
+  margin-top:13px;
+  font-size:12px;
+  color:var(--muted);
+  cursor:pointer;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:950px) {
+  .nav-links {gap:13px}
+  .nav-links a {font-size:10px}
+  .menu-grid {grid-template-columns:repeat(2,1fr)}
+  .values-grid {grid-template-columns:repeat(2,1fr)}
+}
+
+@media(max-width:700px) {
+  .nav-inner {min-height:70px}
+  .mobile-toggle {display:block}
+  .nav-links {
+    position:absolute;
+    top:70px;
+    left:0;
+    right:0;
+    background:var(--dark);
+    padding:20px;
+    display:none;
+    flex-direction:column;
+    align-items:flex-start;
+    border-bottom:1px solid var(--gold);
+  }
+  .nav-links.open {display:flex}
+  .nav-links a {font-size:13px}
+  .brand-name {font-size:20px}
+  .brand-mark {width:42px;height:42px}
+  .hero {min-height:570px}
+  .hero-content {padding:75px 0}
+  .hero h1 {font-size:51px}
+  .story {padding:70px 0}
+  .story-grid {grid-template-columns:1fr;gap:40px}
+  .story-image {min-height:300px}
+  .story-image img {height:320px}
+  .menu-section {padding:70px 0}
+  .gallery-section {padding:70px 0}
+  .gallery-grid {
+    grid-template-columns:repeat(2,1fr);
+    grid-auto-rows:170px;
+  }
+  .gallery-item:first-child {
+    grid-column:span 2;
+    grid-row:span 1;
+  }
+  .footer-grid {grid-template-columns:1fr;gap:25px}
+}
+
+@media(max-width:480px) {
+  .announcement {font-size:8px;letter-spacing:1.5px}
+  .hero h1 {font-size:43px}
+  .hero-description {font-size:13px}
+  .menu-grid {grid-template-columns:1fr}
+  .product-photo {height:230px}
+  .values-grid {grid-template-columns:1fr 1fr}
+  .feature-inner {gap:17px}
+  .feature {font-size:8px}
+  .brand-sub {letter-spacing:2px}
+  .cart-button {padding:9px 11px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="announcement">
+  DA FRATELLI • GOOD FOOD, GOOD MOOD • КОЗЛОДУЙ
+</div>
+
+<!-- NAVIGATION -->
+
+<nav class="navbar">
+  <div class="nav-inner">
+
+    <a href="#home" class="brand">
+      <div class="brand-mark">DF</div>
+      <div>
+        <div class="brand-name">DA FRATELLI</div>
+        <div class="brand-sub">BAKERY • PIZZA • TRADITION</div>
+      </div>
+    </a>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#home">НАЧАЛО</a>
+      <a href="#story">ЗА НАС</a>
+      <a href="#menu">МЕНЮ</a>
+      <a href="#gallery">ГАЛЕРИЯ</a>
+      <a href="#contact">КОНТАКТИ</a>
+    </div>
+
+    <div class="nav-actions">
+      <button class="cart-button" onclick="openCart()">
+        🛒 КОЛИЧКА
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="mobile-toggle" onclick="toggleNav()" aria-label="Отвори меню">☰</button>
+    </div>
+
+  </div>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">WELCOME TO DA FRATELLI</div>
+
+    <h1>
+      С любов към храната.<br>
+      <em>С уважение към традицията.</em>
+    </h1>
+
+    <p class="hero-description">
+      Там, където италианското вдъхновение среща
+      българския вкус. Любими закуски, ароматни пици
+      и малки удоволствия, които правят деня по-хубав.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#menu" class="btn">ОТКРИЙ МЕНЮТО →</a>
+      <a href="tel:+359892961335" class="btn btn-outline">☎ 089 296 1335</a>
+    </div>
+
+    <div class="hero-note">
+      QUALITY • TASTE • TRADITION
+    </div>
+  </div>
+</section>
+
+<!-- FEATURE STRIP -->
+
+<section class="feature-strip">
+  <div class="feature-inner">
+    <div class="feature"><span>✦</span>ДОБЪР ВКУС</div>
+    <div class="feature"><span>♡</span>СЪЗДАДЕНО С ЛЮБОВ</div>
+    <div class="feature"><span>❖</span>БЪЛГАРСКА ТРАДИЦИЯ</div>
+    <div class="feature"><span>✧</span>ИТАЛИАНСКО ВДЪХНОВЕНИЕ</div>
+  </div>
+</section>
+
+<!-- STORY -->
+
+<section class="story" id="story">
+  <div class="container story-grid">
+
+    <div class="story-image">
+      <img
+        src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1100&q=85"
+        alt="Прясно изпечени хлебни изделия">
+    </div>
+
+    <div class="story-copy">
+      <div class="eyebrow">LA NOSTRA FILOSOFIA</div>
+
+      <h2 class="section-title">
+        Повече от храна.<br>
+        Това е отношение.
+      </h2>
+
+      <div class="gold-line" style="margin-left:0"></div>
+
+      <p>
+        В Da Fratelli вярваме, че хубавата храна
+        е много повече от вкус. Тя е спомен, усмивка,
+        уют и повод да се съберем около една маса.
+      </p>
+
+      <p>
+        Вдъхновени от италианската любов към кулинарията
+        и българските традиции, създаваме място за
+        любимите вкусове и ежедневните малки удоволствия.
+      </p>
+
+      <p>
+        От златистата закуска със сирене до ароматната
+        пица – всяко предложение е покана да се насладиш
+        на нещо вкусно.
+      </p>
+
+      <div class="story-signature">Da Fratelli – с вкус и сърце.</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- QUOTE -->
+
+<section class="quote">
+  <p>
+    „Най-хубавите моменти започват с добра храна
+    и се превръщат в красиви спомени.“
+  </p>
+  <small>THE DA FRATELLI SPIRIT</small>
+</section>
+
+<!-- MENU -->
+
+<section class="menu-section" id="menu">
+  <div class="container">
+
+    <div class="menu-heading">
+      <div class="eyebrow">IL NOSTRO MENU</div>
+      <h2 class="section-title">Нашите вкусни предложения</h2>
+      <div class="gold-line"></div>
+      <p class="section-description">
+        От традиционните български закуски до любимите
+        италиански вкусове – открий своето удоволствие.
+      </p>
+
+      <div class="search-wrap">
+        <input
+          class="search-input"
+          id="searchInput"
+          type="search"
+          placeholder="⌕  Потърси любим продукт..."
+          oninput="filterProducts()">
+      </div>
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" data-cat="all">Всички</button>
+      <button class="filter-btn" data-cat="pizza">Пици</button>
+      <button class="filter-btn" data-cat="snacks">Закуски</button>
+      <button class="filter-btn" data-cat="rolls">Пица руло и парче</button>
+      <button class="filter-btn" data-cat="mekitsi">Мекици</button>
+      <button class="filter-btn" data-cat="kozunak">Козунаци</button>
+      <button class="filter-btn" data-cat="pockets">Джобове</button>
+      <button class="filter-btn" data-cat="hotdog">Хотдог и други</button>
+      <button class="filter-btn" data-cat="fries">Пържени картофки</button>
+    </div>
+
+    <div class="menu-grid" id="menuGrid"></div>
+
+  </div>
+</section>
+
+<!-- GALLERY -->
+
+<section class="gallery-section" id="gallery">
+  <div class="container">
+
+    <div class="gallery-heading">
+      <div class="eyebrow">A TASTE OF DA FRATELLI</div>
+      <h2 class="section-title">Вкусът има своята красота</h2>
+      <div class="gold-line"></div>
+      <p class="section-description">
+        Малките удоволствия, които правят всеки ден специален.
+      </p>
+    </div>
+
+    <div class="gallery-grid">
+
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1000&q=85" alt="Италианска пица">
+        <div class="gallery-caption">Италианско вдъхновение</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://www.bgonair.bg/media/files/resized/article/w1280x720/412/54d45119bebd1ad1b9b1ecf462290412-mekici.jpeg" alt="Български мекици">
+        <div class="gallery-caption">Български традиции</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://www.bgonair.bg/media/files/resized/article/w1280x720/d62/df60c296957fde1e216f820b72688d62-kozunak.jpg" alt="Козунак">
+        <div class="gallery-caption">Вкусът на празника</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1576107232684-1279f390859f?auto=format&fit=crop&w=800&q=85" alt="Пържени картофки">
+        <div class="gallery-caption">Любими удоволствия</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://www.flagman.bg/news/2026/03/31/177496695993784.png" alt="Закуска със сирене">
+        <div class="gallery-caption">Златиста закуска</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
+
+<section class="values-section">
+  <div class="container">
+
+    <div class="eyebrow">WHY DA FRATELLI</div>
+    <h2 class="section-title">Нашата философия</h2>
+    <div class="gold-line"></div>
+
+    <p class="section-description">
+      Защото истински добрият вкус се крие в отношението,
+      вдъхновението и радостта от споделянето.
+    </p>
+
+    <div class="values-grid">
+
+      <div class="value-card">
+        <div class="value-icon">✦</div>
+        <h3>Традиция</h3>
+        <p>Уважение към българските вкусове и кулинарното наследство.</p>
+      </div>
+
+      <div class="value-card">
+        <div class="value-icon">♡</div>
+        <h3>Любов</h3>
+        <p>Внимание към детайлите и удоволствие във всяка хапка.</p>
+      </div>
+
+      <div class="value-card">
+        <div class="value-icon">✧</div>
+        <h3>Вдъхновение</h3>
+        <p>Италианско настроение и любими вкусове за всеки ден.</p>
+      </div>
+
+      <div class="value-card">
+        <div class="value-icon">❖</div>
+        <h3>Споделяне</h3>
+        <p>Най-вкусните моменти са тези, които споделяме.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+
+<section class="cta">
+  <div class="eyebrow">GRAZIE DI CUORE</div>
+  <h2>Една хапка. Много настроение.</h2>
+  <p>
+    Благодарим ви, че сте част от света на Da Fratelli.
+    Очакваме ви за още много вкусни моменти!
+  </p>
+  <a href="tel:+359892961335" class="btn">☎ ОБАДИ СЕ СЕГА</a>
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer" id="contact">
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div>
+        <div class="footer-logo">DA FRATELLI</div>
+        <div class="eyebrow">BAKERY • PIZZA • TRADITION</div>
+        <p>
+          С любов към храната и уважение към традицията.
+          Добър вкус, добро настроение!
+        </p>
+      </div>
+
+      <div>
+        <h3>Контакти</h3>
+        <p>📍 гр. Козлодуй</p>
+        <p>ул. „Освободител“ 71</p>
+        <p>☎ <a href="tel:+359892961335">089 296 1335</a></p>
+      </div>
+
+      <div>
+        <h3>Последвай ни</h3>
+        <div class="footer-links">
+          <a href="https://www.instagram.com/da_fratelli/" target="_blank" rel="noopener">Instagram ↗</a>
+          <a href="https://www.facebook.com/search/top?q=da%20fratelli" target="_blank" rel="noopener">Facebook ↗</a>
+          <a href="#menu">Нашето меню</a>
+          <a href="#story">За Da Fratelli</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 DA FRATELLI • ВСИЧКИ ПРАВА ЗАПАЗЕНИ.
+      <br>GOOD FOOD, GOOD MOOD!
+    </div>
+
+  </div>
+</footer>
+
+<!-- CART BACKGROUND -->
+
+<div class="overlay" id="overlay" onclick="closeCart()"></div>
+
+<!-- CART -->
+
+<aside class="cart-drawer" id="cartDrawer">
+  <div class="cart-header">
+    <h2>Твоята поръчка</h2>
+    <button class="close-cart" onclick="closeCart()" aria-label="Затвори">×</button>
+  </div>
+
+  <div class="cart-items" id="cartItems">
+    <div class="cart-empty">
+      <div style="font-size:35px">🛒</div>
+      <p>Количката ти е празна.</p>
+      <p>Избери нещо вкусно от менюто!</p>
+    </div>
+  </div>
+
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span>Общо:</span>
+      <span id="cartTotal">0,00 €</span>
+    </div>
+    <button class="btn" onclick="checkout()">
+      ПРОДЪЛЖИ КЪМ ПОРЪЧКА →
+    </button>
+    <div class="cart-note">
+      Поръчката се подготвя като SMS до обекта.
+      Изпращането се потвърждава от твоя телефон.
+    </div>
+  </div>
+</aside>
+
+<!-- ORDER FORM -->
+
+<div class="order-modal" id="orderModal">
+  <div class="order-box">
+
+    <div class="eyebrow">DA FRATELLI</div>
+    <h2>Детайли за поръчката</h2>
+    <p>Попълни информацията, за да подготвиш SMS поръчката.</p>
+
+    <form id="orderForm">
+
+      <div class="form-group">
+        <label for="customerName">Твоето име *</label>
+        <input id="customerName" required placeholder="Име и фамилия">
+      </div>
+
+      <div class="form-group">
+        <label for="customerPhone">Телефон за връзка *</label>
+        <input id="customerPhone" type="tel" required placeholder="Твоят телефон">
+      </div>
+
+      <div class="form-group">
+        <label for="orderType">Получаване</label>
+        <select id="orderType" style="width:100%;padding:12px;border:1px solid var(--line);background:white">
+          <option value="Взимане от обекта">Взимане от обекта</option>
+          <option value="Доставка – уточнява се по телефона">Доставка – уточнява се по телефона</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="orderAddress">Адрес (ако е необходим)</label>
+        <input id="orderAddress" placeholder="Адрес за доставка">
+      </div>
+
+      <div class="form-group">
+        <label for="orderNotes">Допълнителни бележки</label>
+        <textarea id="orderNotes" placeholder="Допълнителни желания..."></textarea>
+      </div>
+
+      <button class="btn" type="submit">СЪЗДАЙ SMS ПОРЪЧКА</button>
+
+    </form>
+
+    <span class="order-cancel" onclick="closeOrder()">Отказ</span>
+  </div>
+</div>
+
+<script>
+/* PRODUCT DATA */
+
+const products = [
+  {
+    category:"pizza",
+    name:"Пици",
+    tag:"ITALIAN INSPIRATION",
+    description:"Ароматът на Италия – любимо удоволствие, което винаги си заслужава.",
+    image:"https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=900&q=85",
+    items:[
+      ["Малка пица",3.00],
+      ["Голяма пица",5.00],
+      ["Пица руло",2.50],
+      ["Пица парче",2.00]
+    ]
+  },
+  {
+    category:"snacks",
+    name:"Закуски",
+    tag:"BULGARIAN BREAKFAST",
+    description:"Златиста коричка, нежна плънка и вкус на любима закуска.",
+    image:"https://www.flagman.bg/news/2026/03/31/177496695993784.png",
+    items:[
+      ["Закуска",2.50],
+      ["Закуска със сирене",3.00]
+    ]
+  },
+  {
+    category:"rolls",
+    name:"Пица руло и парче",
+    tag:"ITALIAN STREET FOOD",
+    description:"Любимият вкус на пицата в удобна и изкушаваща форма.",
+    image:"https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=85",
+    items:[
+      ["Пица руло",2.50],
+      ["Пица парче",2.00]
+    ]
+  },
+  {
+    category:"mekitsi",
+    name:"Мекици",
+    tag:"TASTE OF BULGARIA",
+    description:"Българска класика с пухкава сърцевина и любими добавки.",
+    image:"https://www.bgonair.bg/media/files/resized/article/w1280x720/412/54d45119bebd1ad1b9b1ecf462290412-mekici.jpeg",
+    items:[
+      ["Голяма мекица",1.50],
+      ["+ Кашкавал",2.50],
+      ["+ Шоколад",3.00],
+      ["+ Шунка и кашкавал",3.40],
+      ["+ със сирене",2.25]
+    ]
+  },
+  {
+    category:"kozunak",
+    name:"Козунаци",
+    tag:"BULGARIAN TRADITION",
+    description:"Символ на празника, дома и споделените моменти.",
+    image:"https://www.bgonair.bg/media/files/resized/article/w1280x720/d62/df60c296957fde1e216f820b72688d62-kozunak.jpg",
+    items:[
+      ["Малък",2.45],
+      ["С шоколад",3.20],
+      ["С мармалад",3.00],
+      ["Среден",3.50],
+      ["Голям",7.00]
+    ]
+  },
+  {
+    category:"pockets",
+    name:"Джобове",
+    tag:"FRESH & DELICIOUS",
+    description:"Топло, вкусно и засищащо удоволствие за всеки глад.",
+    image:"https://images.unsplash.com/photo-1619740455993-9e612b1af08a?auto=format&fit=crop&w=900&q=85",
+    items:[
+      ["Джоб голям",3.00],
+      ["С шунка",3.50],
+      ["С пуешка",3.80],
+      ["С чоризо",3.75]
+    ]
+  },
+  {
+    category:"hotdog",
+    name:"Хотдог и други",
+    tag:"STREET FOOD FAVORITES",
+    description:"Класически любими предложения за вкусна и бърза хапка.",
+    image:"https://images.unsplash.com/photo-1619740455993-9e612b1af08a?auto=format&fit=crop&w=900&q=85",
+    items:[
+      ["Хотдог",2.00],
+      ["Френски картофи",2.50],
+      ["Пица руло",2.50],
+      ["Пица парче",2.00]
+    ]
+  },
+  {
+    category:"fries",
+    name:"Пържени картофки",
+    tag:"GOLDEN FAVORITES",
+    description:"Златисти, апетитни и винаги добра идея.",
+    image:"https://images.unsplash.com/photo-1576107232684-1279f390859f?auto=format&fit=crop&w=900&q=85",
+    items:[
+      ["Малки",2.50],
+      ["Големи",3.50]
+    ]
+  }
+];
+
+/* CART STATE */
+
+let cart = [];
+let activeCategory = "all";
+
+function money(value) {
+  return value.toFixed(2).replace(".",",") + " €";
+}
+
+function escapeHTML(value) {
+  return String(value).replace(/[&<>"']/g, char => ({
+    "&":"&amp;",
+    "<":"&lt;",
+    ">":"&gt;",
+    '"':"&quot;",
+    "'":"&#39;"
+  })[char]);
+}
+
+/* RENDER MENU */
+
+function renderMenu() {
+  const grid = document.getElementById("menuGrid");
+  const search = document.getElementById("searchInput").value.toLowerCase().trim();
+
+  const filtered = products.filter(product => {
+    const categoryMatch =
+      activeCategory === "all" || product.category === activeCategory;
+
+    const searchText = [
+      product.name,
+      product.description,
+      ...product.items.map(item => item[0])
+    ].join(" ").toLowerCase();
+
+    return categoryMatch && searchText.includes(search);
+  });
+
+  if (!filtered.length) {
+    grid.innerHTML = '<div class="empty-message">Няма намерени продукти. Опитай с друга дума.</div>';
+    return;
+  }
+
+  grid.innerHTML = filtered.map(product => `
+    <article class="product-card">
+      <div class="product-photo">
+        <img src="${product.image}" alt="${escapeHTML(product.name)}" loading="lazy">
+      </div>
+      <div class="product-body">
+        <div class="product-tag">${escapeHTML(product.tag)}</div>
+        <h3>${escapeHTML(product.name)}</h3>
+        <p class="product-description">${escapeHTML(product.description)}</p>
+        <ul class="product-list">
+          ${product.items.map((item,index) => `
+            <li class="product-item">
+              <span>${escapeHTML(item[0])}</span>
+              <span style="display:flex;align-items:center;gap:9px">
+                <span class="product-price">${money(item[1])}</span>
+                <button class="add-button"
+                  onclick="addToCart(${JSON.stringify(product.category)},${index})"
+                  aria-label="Добави ${escapeHTML(item[0])}">
+                  + ДОБАВИ
+                </button>
+              </span>
+            </li>
+          `).join("")}
+        </ul>
+      </div>
+    </article>
+  `).join("");
+}
+
+function filterProducts() {
+  renderMenu();
+}
+
+document.querySelectorAll(".filter-btn").forEach(button => {
+  button.addEventListener("click", () => {
+    document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+    button.classList.add("active");
+    activeCategory = button.dataset.cat;
+    renderMenu();
+  });
+});
+
+/* ADD TO CART */
+
+function addToCart(category,index) {
+  const product = products.find(p => p.category === category);
+  if (!product) return;
+
+  const item = product.items[index];
+  const key = category + "-" + index;
+  const existing = cart.find(c => c.key === key);
+
+  if (existing) {
+    existing.quantity++;
+  } else {
+    cart.push({
+      key,
+      name:product.name + " – " + item[0],
+      price:item[1],
+      quantity:1
+    });
+  }
+
+  updateCart();
+
+  const button = document.querySelector(".cart-button");
+  button.style.transform = "scale(1.08)";
+  setTimeout(() => button.style.transform = "",180);
+}
+
+function changeQuantity(key,amount) {
+  const item = cart.find(c => c.key === key);
+  if (!item) return;
+
+  item.quantity += amount;
+
+  if (item.quantity <= 0) {
+    cart = cart.filter(c => c.key !== key);
+  }
+
+  updateCart();
+}
+
+function removeItem(key) {
+  cart = cart.filter(c => c.key !== key);
+  updateCart();
+}
+
+/* UPDATE CART */
+
+function updateCart() {
+  const count = cart.reduce((sum,item) => sum + item.quantity,0);
+  const total = cart.reduce((sum,item) => sum + item.price * item.quantity,0);
+
+  document.getElementById("cartCount").textContent = count;
+  document.getElementById("cartTotal").textContent = money(total);
+
+  const container = document.getElementById("cartItems");
+
+  if (!cart.length) {
+    container.innerHTML = `
+      <div class="cart-empty">
+        <div style="font-size:35px">🛒</div>
+        <p>Количката ти е празна.</p>
+        <p>Избери нещо вкусно от менюто!</p>
+      </div>`;
+    return;
+  }
+
+  container.innerHTML = cart.map(item => `
+    <div class="cart-row">
+      <div>
+        <h4>${escapeHTML(item.name)}</h4>
+        <small>${money(item.price)} / бр.</small>
+        <div class="quantity-controls">
+          <button onclick="changeQuantity('${item.key}',-1)">−</button>
+          <strong>${item.quantity}</strong>
+          <button onclick="changeQuantity('${item.key}',1)">+</button>
+        </div>
+      </div>
+      <div style="text-align:right">
+        <strong>${money(item.price * item.quantity)}</strong>
+        <br>
+        <button class="remove-item" onclick="removeItem('${item.key}')">Премахни</button>
+      </div>
+    </div>
+  `).join("");
+}
+
+/* OPEN / CLOSE CART */
+
+function openCart() {
+  document.getElementById("cartDrawer").classList.add("open");
+  document.getElementById("overlay").classList.add("open");
+  document.body.classList.add("no-scroll");
+}
+
+function closeCart() {
+  document.getElementById("cartDrawer").classList.remove("open");
+  document.getElementById("overlay").classList.remove("open");
+  document.body.classList.remove("no-scroll");
+}
+
+function toggleNav() {
+  document.getElementById("navLinks").classList.toggle("open");
+}
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    document.getElementById("navLinks").classList.remove("open");
+  });
+});
+
+/* CHECKOUT */
+
+function checkout() {
+  if (!cart.length) {
+    alert("Количката е празна. Добави продукти от менюто.");
+    return;
+  }
+
+  closeCart();
+  document.getElementById("orderModal").classList.add("open");
+  document.body.classList.add("no-scroll");
+}
+
+function closeOrder() {
+  document.getElementById("orderModal").classList.remove("open");
+  document.body.classList.remove("no-scroll");
+}
+
+document.getElementById("orderForm").addEventListener("submit",function(event) {
+  event.preventDefault();
+
+  if (!cart.length) {
+    alert("Количката е празна.");
+    closeOrder();
+    return;
+  }
+
+  const name = document.getElementById("customerName").value.trim();
+  const phone = document.getElementById("customerPhone").value.trim();
+  const type = document.getElementById("orderType").value;
+  const address = document.getElementById("orderAddress").value.trim();
+  const notes = document.getElementById("orderNotes").value.trim();
+
+  const total = cart.reduce((sum,item) => sum + item.price * item.quantity,0);
+
+  let message = "ЗДРАВЕЙТЕ, DA FRATELLI! ИСКАМ ДА НАПРАВЯ ПОРЪЧКА:%0A%0A";
+
+  message += "Име: " + name + "%0A";
+  message += "Телефон: " + phone + "%0A";
+  message += "Получаване: " + type + "%0A";
+
+  if (address) message += "Адрес: " + address + "%0A";
+
+  message += "%0AПРОДУКТИ:%0A";
+
+  cart.forEach(item => {
+    message += "- " + item.name +
+      " x " + item.quantity +
+      " = " + money(item.price * item.quantity) + "%0A";
+  });
+
+  message += "%0AОБЩО: " + money(total);
+
+  if (notes) {
+    message += "%0AБележки: " + notes;
+  }
+
+  const smsURL = "sms:+359892961335?body=" + message;
+
+  closeOrder();
+
+  window.location.href = smsURL;
+});
+
+/* ESCAPE KEY */
+
+document.addEventListener("keydown",event => {
+  if (event.key === "Escape") {
+    closeCart();
+    closeOrder();
+  }
+});
+
+/* INITIALIZE */
+
+renderMenu();
+updateCart();
+
+</script>
+
+</body>
+</html>
